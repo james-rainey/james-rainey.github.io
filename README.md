@@ -33,9 +33,8 @@ The homepage shows the project's image, description, contribution (when supplied
 | News item | add `_news/YYYY-MM-DD-short-name.md` with a `date:` and one or two sentences |
 | Paper | add a BibTeX entry to `_bibliography/papers.bib`. Optional fields: `abbr` (venue badge), `website`, `pdf`, `code`, `project`, `selected={true}` (show on home page) |
 | Project | add `_projects/name.md` with `title`, `tagline`, `img`, `category` (`PostDoc`, `PhD` or `fun`; anything else is hidden), `tags` and optional `links` |
-| CV | `_data/resume.json` (read at build time, not published); put a PDF in `assets/pdf/` and set `cv_pdf` in `_pages/cv.md` |
 | Social links | `_data/socials.yml` |
 
 ## Design
 
-Styles live in `_sass/`: `_tokens.scss` holds every colour, font and spacing value (light and dark themes), `_base.scss` the element defaults and prose, `_layout.scss` the page chrome and `_components.scss` the cards, timeline and publication list. Layouts are in `_layouts/` and the only script is `assets/js/site.js`.
+Styles live in `_sass/`: `_tokens.scss` holds every colour, font and spacing value (light and dark themes), `_base.scss` the element defaults and prose, `_layout.scss` the page chrome and `_components.scss` the cards and publication list. Layouts are in `_layouts/` and the only script is `assets/js/site.js`.
