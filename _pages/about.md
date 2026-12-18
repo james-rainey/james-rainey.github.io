@@ -9,7 +9,7 @@ pitch: I build technology for trusted digital media, turning the JPEG Trust inte
 profile:
   image: james.png
 
-featured_projects: [OpenJPT, ALGAE_watch, DMI]
+featured_projects: [OpenJPT, ALGAE_watch, INFORM]
 
 research_areas:
   - title: Trust in Digital Media

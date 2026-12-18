@@ -24,7 +24,7 @@ layout: default
 {% assign project_dates = page.project_dates | default: '' %}
 {% assign project_status = page.project_status | default: '' %}
 {% if my_role != '' or project_dates != '' or project_status != '' %}
-  <section class="project-details prose" aria-label="Project details">
+  <section class="project-details prose prose--full" aria-label="Project details">
     {% if page.my_role and page.my_role != '' %}<p><strong>My role:</strong> {{ page.my_role | escape }}</p>{% endif %}
     {% if page.project_dates and page.project_dates != '' %}<p><strong>Dates:</strong> {{ page.project_dates | escape }}</p>{% endif %}
     {% if page.project_status and page.project_status != '' %}<p><strong>Status:</strong> {{ page.project_status | escape }}</p>{% endif %}
@@ -37,7 +37,7 @@ layout: default
   </div>
 {% endif %}
 
-<article class="prose">
+<article class="prose prose--full">
   {{ content }}
 </article>
 
